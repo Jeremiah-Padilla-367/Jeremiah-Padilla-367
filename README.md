@@ -1,16 +1,15 @@
-## Hi there 👋
+# Yo, I'm Jeremiah-Padilla-367 ✨
 
-<!--
-**Jeremiah-Padilla-367/Jeremiah-Padilla-367** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist who loves martial arts
 
-Here are some ideas to get you started:
+Hey! Optimizing for simplicity. Mostly Dart. Into dogs. Speaks Slovak.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently:** Building a browser extension; Exploring automation; Learning Rust and PHP.
+
+**On my radar:** automation, side projects and Linux
+
+**About me:** Data scientist · Julia.
+
+**Spoken languages:** Native Romanian, learning Estonian
+
+**Toolbox:** Julia, TypeScript & Node.js, HTML & CSS, Elixir, Rust & Linux
